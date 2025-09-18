@@ -1,0 +1,15 @@
+{
+  "name": "stock2-app",
+  "version": "1.0.0",
+  "description": "S&P 500 stock data visualization app",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "chart.js": "^4.4.0",
+    "node-cache": "^5.1.2"
+  }
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stock2-App</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>S&P 500 Stock Viewer</h1>
+    <div class="stock-selector">
+      <label for="stock-select">Select a stock symbol:</label>
+      <select id="stock-select">
+        <option value="">-- Select a symbol --</option>
+      </select>
+      <button id="load-btn">Load Data</button>
+    </div>
+    
+    <div class="loading" id="loading">Loading data...</div>
+    
+    <div class="chart-container">
+      <canvas id="stock-chart"></canvas>
+    </div>
+    
+    <div class="chart-container rsi-chart-container">
+      <canvas id="rsi-chart"></canvas>
+    </div>
+    
+    <div class="info-panel">
+      <h2 id="stock-name">Select a stock to view data</h2>
+      <div id="stock-info"></div>
+    </div>
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
